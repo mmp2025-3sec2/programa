@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CAT 966H - Mantenimiento</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <div class="header-contenido">
+            <img
+            src="img/logo_cetemin.png"
+            class="logo-cetemin">
+                <div class="header-texto">
+                    <h1>CAT 966H</h1>
+                    <p>
+                        Cronograma de mantenimiento preventivo
+                    </p>
+                </div>
+                <img
+                src="img/logo_equipo.png"
+                class="logo-equipo">
+            </div>
+        </header>
+        <section class="hero">
+                <img src="img/cat966h.png" alt="CAT 966H">
+                <h2>Cargador Frontal CAT 966H</h2>
+                <p>
+                    Equipo de maquinaria pesada utilizado en minería y movimiento de tierra.
+                </p>
+                <div class="panel-tecnico">
+                    <span>EFSRT SYSTEM</span>
+                    <span>CAT 966H</span>
+                    <span>MANTENIMIENTO PREVENTIVO</span>
+                </div>
+                <div class="contenedor-botones">
+                    <button id="btnPM">
+                        🛠 Ver PMs
+                    </button>
+                    <button onclick="window.location.href='plan.html'">
+                        📋 Plan de mantenimiento
+                    </button>
+                    <button onclick="window.location.href='programa.html'">
+                        📅 Programa de mantenimiento
+                    </button>
+                    <button id="btnMateriales">
+                        📥 Descargar materiales
+                    </button>
+                </div>
+        </section>
+
+        <section class="pms" id="seccion-pms">
+            <h2>Planes de Mantenimiento</h2>
+                <p class="descripcion-pm">
+                    Los planes de mantenimiento permiten realizar inspecciones y servicios preventivos
+                    para garantizar el correcto funcionamiento y la seguridad del cargador frontal CAT 966H.
+                </p>
+                <div class="contenedor-pm">
+
+                    <div class="tarjeta-pm">
+                                <h3>PM1</h3>
+                                <p>250 Horas</p>
+                            <a href="pm1.html">
+                                <button>
+                                    Ver Actividades
+                                </button>
+                            </a>
+                                </button>
+                    </div>
+
+                    <div class="tarjeta-pm">
+                        <h3>PM2</h3>
+                        <p>500 Horas</p>
+                        <a href="pm2.html">
+                            <button>
+                                Ver Actividades
+                            </button>
+                        </a>
+                    </div>
+
+                    <div class="tarjeta-pm">
+                        <h3>PM3</h3>
+                        <p>1000 Horas</p>
+                        <a href="pm3.html">
+                            <button>
+                                Ver Actividades
+                            </button>
+                        </a>
+                    </div>
+
+                    <div class="tarjeta-pm">
+                        <h3>PM4</h3>
+                        <p>2000 Horas</p>
+                        <a href="pm4.html">
+                            <button>
+                                Ver Actividades
+                            </button>
+                        </a>
+                    </div>
+
+                </div>
+        </section>
+        
+        <section class="detalle-pm" id="materiales">
+            <h2>Descargar Planos del Equipo</h2>
+            <div id="contenido-pm">
+                <p class="texto-planos">
+                    Descargue los planos técnicos del cargador frontal
+                    CAT 966H para consulta y mantenimiento especializado.
+                </p>
+                <div class="botones-planos">
+                    <a href="plano/plano_hidraulico.pdf" download>
+                        <button>
+                            Plano Hidráulico
+                        </button>
+                    </a>
+                    <a href="plano/plano_electrico.pdf" download>
+                        <button>
+                            Plano Eléctrico
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <script src="script.js"></script>
+    </body>
+</html>

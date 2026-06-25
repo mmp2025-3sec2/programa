@@ -1,0 +1,297 @@
+/* =============================== */
+/* PROGRAMA - PLANIFICACIÓN */
+/* =============================== */
+.panel-fechas{
+    width:94%;
+    max-width:1800px;
+    margin:40px auto;
+    padding:30px;
+    background:rgba(15,15,15,0.75);
+    border:1px solid rgba(244,195,0,0.15);
+    border-radius:18px;
+    backdrop-filter:blur(6px);
+    box-shadow:
+    0px 0px 25px rgba(0,0,0,0.35);
+}
+.panel-fechas h2{
+    color:#f4c300;
+    margin-bottom:25px;
+}
+.configuracion{
+    display:flex;
+    gap:20px;
+    align-items:flex-end;
+    flex-wrap:wrap;
+    margin-bottom:30px;
+}
+.grupo{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+.grupo label{
+    color:#f4c300;
+    font-weight:600;
+}
+.grupo select{
+    width:200px;
+    height:45px;
+    background:#101826;
+    color:white;
+    border:1px solid rgba(244,195,0,0.15);
+    border-radius:10px;
+    padding:0 15px;
+    font-size:15px;
+}
+.grupo select:focus{
+    outline:none;
+    border-color:#f4c300;
+    box-shadow:
+    0px 0px 10px rgba(244,195,0,0.20);
+}
+#btn-generar{
+    height:45px;
+    padding:0 28px;
+    border:none;
+    border-radius:10px;
+    background:#f4c300;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.25s;
+}
+#btn-generar:hover{
+    transform:translateY(-2px);
+}
+.leyenda-pm{
+    display:flex;
+    gap:18px;
+    margin-bottom:30px;
+}
+.leyenda-pm span{
+    padding:10px 18px;
+    border-radius:25px;
+    font-weight:bold;
+}
+.leyenda-pm50{
+    background:#b6d7a8;
+    color:#111;
+}
+.leyenda-pm1{
+    background:#a4c2f4;
+    color:#111;
+}
+.leyenda-pm2{
+    background:#ffe599;
+    color:#111;
+}
+.leyenda-pm3{
+    background:#efefef;
+    color:#111;
+}
+.leyenda-pm4{
+    background:#d5a6bd;
+    color:#111;
+}
+.acciones-meses{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-bottom:35px;
+}
+.acciones-meses button{
+    background:#101826;
+    color:white;
+    border:1px solid rgba(244,195,0,0.15);
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.25s;
+}
+.acciones-meses button:hover{
+    border-color:#f4c300;
+    transform:translateY(-2px);
+}
+#contenedor-programacion{
+    overflow-x:auto;
+    padding:20px;
+    border-radius:14px;
+    background:rgba(255,255,255,0.03);
+    min-height:150px;
+}
+.tabla-fechas{
+    width:max-content;
+    min-width:1200px;
+    table-layout:fixed;
+    border-collapse:collapse;
+    background:#101826;
+}
+.tabla-fechas th,
+.tabla-fechas td{
+    border:1px solid rgba(244,195,0,0.12);
+    padding:10px;
+    text-align:center;
+    color:white;
+}
+.tabla-fechas th{
+    background:#172338;
+    color:#f4c300;
+    font-weight:bold;
+}
+.tabla-fechas th[colspan="4"]{
+    font-size:18px;
+}
+.mes-encabezado{
+    padding:0;
+}
+.celda-fecha{
+    width:48px;
+    min-width:48px;
+    height:42px;
+    padding:0;
+    box-sizing:border-box;
+    background:#101826;
+    cursor:pointer;
+    transition:0.25s;
+    user-select:none;
+}
+.celda-fecha:hover{
+    background:#24324a;
+    transform:scale(1.05);
+}
+.celda-fecha:hover{
+    background:#24324a;
+}
+.pm50-activo{
+    background:#b6d7a8!important;
+    border:1px solid rgba(
+        0,
+        0,
+        0,
+        0.18
+    )!important;
+}
+.pm1-activo{
+    background:#a4c2f4!important;
+    border:1px solid rgba(
+        0,
+        0,
+        0,
+        0.18
+    )!important;
+}
+.pm2-activo{
+    background:#ffe599!important;
+    border:1px solid rgba(
+        0,
+        0,
+        0,
+        0.18
+    )!important;
+}
+.pm3-activo{
+    background:#efefef!important;
+    border:1px solid rgba(
+        0,
+        0,
+        0,
+        0.18
+    )!important;
+}
+.pm4-activo{
+    background:#d5a6bd!important;
+    border:1px solid rgba(
+        0,
+        0,
+        0,
+        0.18
+    )!important;
+}
+.pm50{
+    background:#2e7d32;
+    color:white;
+}
+.tabla-fechas{
+    animation:aparecerTabla 0.35s ease;
+}
+@keyframes aparecerTabla{
+    from{
+    opacity:0;
+        transform:translateY(12px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+.contenedor-mes{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    width:100%;
+    box-sizing:border-box;
+    height:100%;
+    padding:0 8px;
+}
+.btn-borrar-mes{
+    width:26px;
+    height:26px;
+    padding:0;
+    margin:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    line-height:1;
+    border:none;
+    border-radius:50%;
+    background:#b30000;
+    color:white;
+    font-size:13px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.25s;
+    flex-shrink:0;
+}
+.btn-borrar-mes:hover{
+    background:#ff2b2b;
+    transform:scale(1.08);
+}
+.fila-padre td{
+    background:#172338;
+    color:#f4c300;
+    font-weight:bold;
+    font-size:18px;
+    text-align:left;
+    padding:18px 25px;
+    border-top:2px solid rgba(244,195,0,0.18);
+}
+.fila-padre .item-sistema{
+    text-align:center;
+    padding:0;
+    vertical-align:middle;
+}
+.celda-fecha,
+.tabla-fechas thead tr:nth-child(2) th{
+    width:48px;
+    min-width:48px;
+    max-width:48px;
+}
+.flecha-sistema{
+    display:inline-block;
+    width:22px;
+    cursor:pointer;
+    transition:0.25s;
+    user-select:none;
+}
+.borde-fin-mes{
+    border-right:3px solid #f4c300 !important;
+}
+.descripcion-actividad{
+    text-align:left !important;
+    padding-left:18px !important;
+    vertical-align:top;
+}
+.programa-contenedor,
+.panel-fechas{
+    margin-top:60px;
+}

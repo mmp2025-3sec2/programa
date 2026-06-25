@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PM50 - 50 Horas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>PM50 - 50 HORAS</h1>
+        <p>
+            Actividades de mantenimiento preventivo
+            del cargador frontal CAT 966H.
+        </p>
+    </header>
+
+    <section class="progreso-pm">
+        <h2>Progreso del Mantenimiento</h2>
+        <div class="barra-contenedor">
+            <div class="barra-progreso" id="barra-progreso"></div>
+        </div>
+        <p id="texto-progreso">
+            0 de 21 actividades completadas
+        </p>
+    </section>
+
+    <div class="contenedor-imprimir">
+        <button onclick="generarOT()">
+            📄 Generar Informe
+        </button>
+    </div>
+
+
+        <div id="contenido-pm">
+
+    <div class="actividad">
+        <img src="50H/filtroaire.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Filtro de aire del motor (primario)</h3>
+            </div>
+            <p>Inspeccionar el filtro primario de aire del motor y limpiarlo con presión de aire no mayor a 207 kPa, verificando que no presente daños, saturación o deformaciones.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="50H/nivelmotor.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Nivel de aceite del motor</h3>
+            </div>
+            <p>Verificar el nivel de aceite del motor mediante la varilla de medición, asegurando que se encuentre dentro del rango recomendado y sin signos de contaminación.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="50H/nivelhidraulico.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Nivel del aceite del sistema hidráulico</h3>
+            </div>
+            <p>Comprobar el nivel de aceite hidráulico y revisar posibles fugas en mangueras, cilindros, conexiones y componentes del sistema.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="50H/transmicion.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Nivel de aceite de la transmisión</h3>
+            </div>
+            <p>Verificar el nivel de aceite de la transmisión, observando su condición general para detectar bajo nivel, contaminación o presencia de fugas.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="50H/residuotanque.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Agua y sedimentos del tanque de combustible</h3>
+            </div>
+            <p>Drenar el agua y sedimentos acumulados en el tanque de combustible para evitar contaminación, fallas de inyección y pérdida de rendimiento del motor.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="50H/nivel de refrigerante.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Nivel del refrigerante del sistema de enfriamiento</h3>
+            </div>
+            <p>Verificar el nivel de refrigerante del sistema de enfriamiento y revisar posibles fugas en radiador, mangueras, tapa y conexiones.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="50H/nucleoradiador.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Núcleo del radiador</h3>
+            </div>
+            <p>Inspeccionar el núcleo del radiador, retirando suciedad externa y verificando que no existan obstrucciones, daños, fugas o aletas deformadas.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="50H/cinturon de seguridad.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Cinturón de seguridad</h3>
+            </div>
+            <p>Comprobar el estado del cinturón de seguridad, verificando hebilla, anclajes, retracción y ausencia de cortes, desgaste o daños visibles.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="50H/filtro de cabina.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Filtro de aire de cabina</h3>
+            </div>
+            <p>Revisar el filtro de aire de cabina, limpiando o reemplazando si presenta polvo, saturación o restricción en el flujo de aire.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="50H/ventanas 2.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Ventanas</h3>
+            </div>
+            <p>Limpiar e inspeccionar las ventanas de la cabina, verificando visibilidad, estado del vidrio, sellos y ausencia de rajaduras.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="50H/limpia parabrisa.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Limpiaparabrisas</h3>
+            </div>
+            <p>Comprobar el funcionamiento del limpiaparabrisas, verificando movimiento, estado de las plumillas y correcta limpieza del vidrio.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm2/pivoteinferior.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Cojinetes del pivote inferior del cucharón</h3>
+            </div>
+            <p>Lubricar e inspeccionar los cojinetes del pivote inferior del cucharón, verificando juego excesivo, desgaste o falta de grasa.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="50H/acoplador rapido.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Acoplador rápido</h3>
+            </div>
+            <p>Inspeccionar el acoplador rápido, verificando bloqueo, fijación, limpieza, desgaste y correcta operación del mecanismo de acople.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="50H/cuchillasdelcargador.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Cuchillas del cucharón</h3>
+            </div>
+            <p>Inspeccionar el desgaste, fijación y condición de las cuchillas del cucharón, verificando que no existan fisuras, deformaciones o pernos flojos.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="50H/bisagra.gif">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Bisagra del cucharón y calces del juego libre del brazo de levantamiento</h3>
+            </div>
+            <p>Inspeccionar la bisagra del cucharón y los calces del brazo de levantamiento, verificando holguras, lubricación, desgaste y fijación adecuada.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="50H/terminal.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Terminales de batería</h3>
+            </div>
+            <p>Inspeccionar y limpiar los terminales de batería, verificando ajuste, corrosión, sulfatación y correcta conexión eléctrica.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="50H/panel.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Tablero de instrumentos</h3>
+            </div>
+            <p>Verificar el funcionamiento del tablero de instrumentos, comprobando indicadores, alertas, luces testigo y lectura correcta de parámetros.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="50H/luces de la maquina.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Luces e interruptores</h3>
+            </div>
+            <p>Comprobar el funcionamiento de luces e interruptores, verificando iluminación, activación correcta, conexiones y ausencia de fallas eléctricas.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="50H/inflado.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Inflado de los neumáticos</h3>
+            </div>
+            <p>Verificar la presión de inflado de los neumáticos, considerando 100 PSI en delanteros y 120 PSI en traseros, además de revisar cortes o desgaste.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="50H/extintor.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Presión y vigencia del sistema extintor</h3>
+            </div>
+            <p>Revisar la presión del sistema extintor, verificando que se encuentre entre 150 y 250 PSI, además de comprobar vigencia, sellos y estado general.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="50H/limpia parabrisa.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Depósito del limpiaparabrisas</h3>
+            </div>
+            <p>Verificar el nivel del líquido del depósito del limpiaparabrisas y comprobar que las boquillas pulvericen correctamente sobre el parabrisas.</p>
+        </div>
+    </div>
+
+</div>
+
+    </div>
+
+    <div class="boton-volver">
+        <a href="index.html">
+            ← Volver al inicio
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

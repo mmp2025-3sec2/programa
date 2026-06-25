@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Programa de Mantenimiento</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="programa.css">
+    </head>
+    <body>
+        <header>
+            <div class="header-contenido">
+                <img
+                src="img/logo_cetemin.png"
+                class="logo-cetemin">
+                <div class="header-texto">
+                    <h1>
+                    PROGRAMA DE MANTENIMIENTO
+                    </h1>
+                    <p>
+                    Planificación y programación de actividades
+                    mediante cronograma tipo Gantt.
+                    </p>
+                </div>
+                <img
+                src="img/logo_equipo.png"
+                class="logo-equipo">
+            </div>
+        </header>
+
+        <section class="programa-contenedor">
+            <div class="barra-superior">
+                <button id="btn-reiniciar-programa">
+                Reiniciar
+                </button>                    
+
+                <div class="contenedor-busqueda">
+                    <input 
+                    type="text"
+                    id="buscador-actividad"
+                    placeholder="🔍 Buscar actividad...">
+                    <div id="resultados-busqueda">
+                    </div>
+                </div>
+                       
+                <div class="titulo-filtros">
+                    <span class="icono-filtro">
+                    🔍
+                    </span>
+                    <span>
+                    Filtrar actividades
+                    </span>
+                </div>
+
+                <select id="filtro-sistema">
+                    <option>
+                        Todos los sistemas
+                    </option>
+                </select>
+
+                <select id="filtro-pm">
+                    <option>
+                        Todos los PM
+                    </option>
+                </select>
+
+            </div>
+
+            <div class="titulo-pm">
+                SELECCIONAR INTERVALO ACUMULATIVO:
+            </div>
+
+            <div class="botones-pm">
+                <button
+                class="boton-pm"
+                data-pm="50 HRS">
+                    50 HRS
+                </button>
+                <button
+                    class="boton-pm"
+                    data-pm="PM1">
+                    PM1
+                </button>
+                <button
+                    class="boton-pm"
+                    data-pm="PM2">
+                    PM2
+                </button>
+                <button
+                    class="boton-pm"
+                    data-pm="PM3">
+                    PM3
+                </button>
+                <button
+                    class="boton-pm"
+                    data-pm="PM4">
+                    PM4
+                </button>
+            </div>
+
+            <div class="tabla-programa">
+                <table>
+                    <thead>
+                        <tr>
+                            <th rowspan="2"></th>
+                            <th rowspan="2">Item</th>
+                            <th rowspan="2">Descripción</th>
+                            <th rowspan="2">Acción</th>
+                            <th rowspan="2">Tiempo estimado</th>
+                            <th rowspan="2">Responsable</th>
+                            <th rowspan="2">Código / Viscosidad</th>
+                            <th colspan="2">
+                                Servicio/Horas
+                            </th>
+                        </tr>
+                        <tr>
+                            <th>Cant</th>
+                            <th>Und</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cuerpo-tabla">                            
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <div class="boton-continuar">
+            <button id="btn-continuar">
+                Continuar a planificación →
+            </button>
+        </div>
+        <div class="boton-volver">
+            <a href="index.html">
+                ← Volver al inicio
+            </a>
+        </div>
+        <script src="actividades.js"></script>
+        <script src="programa.js"></script> 
+    </body>
+</html>

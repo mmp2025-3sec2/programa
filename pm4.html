@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>PM4 - 2000 HORAS</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <h1>PM4 - 2000 HORAS</h1>
+            <p>
+                Actividades de mantenimiento preventivo
+                del cargador frontal CAT 966H.
+            </p>
+        </header>
+
+        <section class="progreso-pm">
+            <h2>Progreso del Mantenimiento</h2>
+            <div class="barra-contenedor">
+                <div class="barra-progreso" id="barra-progreso">
+                </div>
+            </div>
+            <p id="texto-progreso">
+                0 de 5 actividades completadas
+            </p>
+        </section>
+
+        <div class="contenedor-imprimir">
+            <button onclick="generarOT()">
+                📄 Generar Informe
+            </button>
+        </div>
+
+        <div id="contenido-pm">
+
+
+<div class="actividad">
+    <img src="pm4/aceite.jpg">
+    <div class="actividad-texto">
+        <div class="titulo-actividad">
+            <input type="checkbox" onclick="marcarActividad(this)">
+            <h3 class="nombre-actividad">Aceite del sistema hidráulico</h3>
+        </div>
+        <p>
+            Realizar el cambio del aceite hidráulico utilizando el lubricante recomendado, verificando limpieza del sistema, ausencia de contaminación y nivel correcto posterior al servicio.
+        </p>
+    </div>
+</div>
+
+<div class="actividad">
+    <img src="pm3/valvuladealivio.gif">
+    <div class="actividad-texto">
+        <div class="titulo-actividad">
+            <input type="checkbox" onclick="marcarActividad(this)">
+            <h3 class="nombre-actividad">Válvula de alivio del tanque hidráulico</h3>
+        </div>
+        <p>
+            Inspeccionar la válvula de alivio del tanque hidráulico verificando su correcta operación, sellado y capacidad para mantener la presión especificada del sistema.
+        </p>
+    </div>
+</div>
+
+<div class="actividad">
+    <img src="pm4/aceitedife.jpg">
+    <div class="actividad-texto">
+        <div class="titulo-actividad">
+            <input type="checkbox" onclick="marcarActividad(this)">
+            <h3 class="nombre-actividad">Aceite del diferencial y de los mandos finales</h3>
+        </div>
+        <p>
+            Realizar el cambio de aceite del diferencial y de los mandos finales utilizando el lubricante especificado y el aditivo 1U-9891 según recomendación del fabricante.
+        </p>
+    </div>
+</div>
+
+<div class="actividad">
+    <img src="pm4/discos.jpg">
+    <div class="actividad-texto">
+        <div class="titulo-actividad">
+            <input type="checkbox" onclick="marcarActividad(this)">
+            <h3 class="nombre-actividad">Discos de frenos (Freno de servicio)</h3>
+        </div>
+        <p>
+            Inspeccionar el estado de los discos de freno de servicio verificando desgaste, condición superficial y presión de operación aproximada de 650 PSI.
+        </p>
+    </div>
+</div>
+
+<div class="actividad">
+    <img src="pm3/desgaste.jpg">
+    <div class="actividad-texto">
+        <div class="titulo-actividad">
+            <input type="checkbox" onclick="marcarActividad(this)">
+            <h3 class="nombre-actividad">Indicador de desgaste del freno de servicio</h3>
+        </div>
+        <p>
+            Verificar el indicador de desgaste del freno de servicio para determinar la condición de los discos y programar reemplazos cuando sea necesario.
+        </p>
+    </div>
+</div>
+
+
+</div>
+
+
+        </div>
+
+        </section>
+        <div class="boton-volver">
+            <a href="index.html">
+                ← Volver al inicio
+            </a>
+        </div>
+
+        <script src="script.js"></script>
+
+    </body>
+</html>

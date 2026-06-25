@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>
+            Programa de Mantenimiento
+        </title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="programa-fechas.css">
+    </head>
+    <body>
+        <header>
+            <div class="header-contenido">
+            <img
+            src="img/logo_cetemin.png"
+            class="logo-cetemin">
+            <div class="header-texto">
+            <h1>
+            PROGRAMA DE MANTENIMIENTO
+            </h1>
+            <p>
+            Planificación de fechas y programación del mantenimiento.
+            </p>
+            </div>
+            <img
+            src="img/logo_equipo.png"
+            class="logo-equipo">
+            </div>
+        </header>
+        <section class="panel-fechas">
+            <h2>
+                Configuración del programa
+            </h2>
+            <div class="configuracion">
+                <div class="grupo">
+                    <label>
+                        Mes inicio
+                    </label>
+                    <select id="mes-inicio">
+                        <option>Enero</option>
+                        <option>Febrero</option>
+                        <option>Marzo</option>
+                        <option>Abril</option>
+                        <option>Mayo</option>
+                        <option>Junio</option>
+                        <option>Julio</option>
+                        <option>Agosto</option>
+                        <option>Septiembre</option>
+                        <option>Octubre</option>
+                        <option>Noviembre</option>
+                        <option>Diciembre</option>
+                    </select>
+                </div>
+
+                <div class="grupo">
+                    <label>
+                        Mes final
+                    </label>
+                    <select id="mes-fin">
+                    <option>Enero</option>
+                    <option>Febrero</option>
+                    <option>Marzo</option>
+                    <option>Abril</option>
+                    <option>Mayo</option>
+                    <option>Junio</option>
+                    <option>Julio</option>
+                    <option>Agosto</option>
+                    <option>Septiembre</option>
+                    <option>Octubre</option>
+                    <option>Noviembre</option>
+                    <option>Diciembre</option>
+                    </select>
+                </div>
+                <button id="btn-generar">
+                    Generar programa
+                </button>
+                <button
+                id="btn-exportar-excel"
+                style="display:none;">
+                    Exportar Excel
+                </button>
+            </div>
+
+            <div class="leyenda-pm">
+                <span class="leyenda-pm50">
+                    50 HRS
+                </span>
+                <span class="leyenda-pm1">
+                    PM1
+                </span>
+                <span class="leyenda-pm2">
+                    PM2
+                </span>
+                <span class="leyenda-pm3">
+                    PM3
+                </span>
+                <span class="leyenda-pm4">
+                    PM4
+                </span>
+            </div>
+
+            <div class="acciones-meses">
+                <button id="agregar-inicio">
+                    + Mes inicio
+                </button>
+                <button id="agregar-final">
+                    + Mes final
+                </button>
+                <button id="eliminar-ultimo">
+                    - Último
+                </button>
+                <button id="reiniciar">
+                    Reiniciar
+                </button>
+            </div>
+            <div
+                id="contenedor-programacion">
+            </div>
+        </section>
+        <div class="boton-volver">
+            <a href="programa.html">
+            ← Volver al programa
+            </a>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/exceljs/dist/exceljs.min.js"></script>
+        <script src="programa-fechas.js"></script>
+        <script src="excel-estilos.js"></script>
+        <script src="excel-export.js"></script>
+    </body>
+</html>

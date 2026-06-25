@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>PM1 - 250 Horas</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <h1>PM1 - 250 HORAS</h1>
+            <p>
+                Actividades de mantenimiento preventivo
+                del cargador frontal CAT 966H.
+            </p>
+        </header>
+
+        <section class="progreso-pm">
+            <h2>Progreso del Mantenimiento</h2>
+            <div class="barra-contenedor">
+                <div class="barra-progreso" id="barra-progreso">
+                </div>
+            </div>
+            <p id="texto-progreso">
+                0 de 25 actividades completadas
+            </p>
+        </section>
+
+        <div class="contenedor-imprimir">
+            <button onclick="generarOT()">
+                📄 Generar Informe
+            </button>
+        </div>
+
+        <div id="contenido-pm">
+
+    <div class="actividad">
+        <img src="pm1/muestraSOS.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Muestra de aceite del motor S·O·S</h3>
+            </div>
+            <p>Tomar una muestra de aceite del motor para análisis S·O·S, verificando contaminación, desgaste interno y condición general del lubricante.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/rotavalvulas.gif">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Evaluar rotaválvulas del motor</h3>
+            </div>
+            <p>Realizar una inspección visual de las rotaválvulas del motor, verificando desgaste, daño, giro irregular o señales de mal funcionamiento.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/respiradero.gif">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Respiradero del cárter</h3>
+            </div>
+            <p>Limpiar e inspeccionar el respiradero del cárter, verificando que no esté obstruido para permitir una correcta ventilación interna del motor.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/filtro.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Aceite y filtro del motor</h3>
+            </div>
+            <p>Reemplazar el aceite y filtro del motor, utilizando el lubricante recomendado y verificando ausencia de fugas después del servicio.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/inyector.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Inyector Unitario Electrónico - Alto voltaje</h3>
+            </div>
+            <p>Inspeccionar el inyector unitario electrónico considerando tensiones entre 90 y 120 V. Antes de intervenir, desconectar ECM y solenoides.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/juego.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Juego de las válvulas del motor</h3>
+            </div>
+            <p>Comprobar y ajustar el juego de válvulas del motor, considerando 0.40 mm en escape y 0.30 mm en admisión para mantener una correcta combustión.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/correa.gif">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Correas</h3>
+            </div>
+            <p>Revisar el estado y tensión de las correas, verificando grietas, desgaste, desalineación o pérdida de tensión durante el funcionamiento.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/filtrotransmision.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Filtro de aceite de la transmisión</h3>
+            </div>
+            <p>Inspeccionar o reemplazar el filtro de aceite de la transmisión para asegurar una correcta filtración y evitar contaminación interna del sistema.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/muestraSOSdiferencial.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Muestra de aceite del diferencial y mandos finales S·O·S</h3>
+            </div>
+            <p>Tomar una muestra de aceite del diferencial y mandos finales para análisis S·O·S, evaluando desgaste, contaminación y condición del lubricante.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/niveldiferencial.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Nivel del aceite del diferencial y mandos finales</h3>
+            </div>
+            <p>Verificar el nivel de aceite del diferencial y mandos finales, revisando posibles fugas, contaminación o bajo nivel de lubricante.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/acumulador.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Acumulador de freno</h3>
+            </div>
+            <p>Comprobar el acumulador de freno realizando como mínimo cinco aplicaciones del pedal antes de que se active la alerta del sistema.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/freno.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Sistema de frenos</h3>
+            </div>
+            <p>Realizar la prueba de retención con el motor a alta en vacío y tercera velocidad, verificando que la máquina no se desplace.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/analisisrefrigerante.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Muestra del refrigerante de enfriamiento S·O·S</h3>
+            </div>
+            <p>Tomar una muestra del refrigerante del sistema de enfriamiento para análisis S·O·S Nivel I o II, evaluando contaminación y condición química.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/osilación.gif">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Cojinetes de oscilación del eje</h3>
+            </div>
+            <p>Lubricar e inspeccionar los cojinetes de oscilación del eje, verificando desgaste, holguras anormales y correcta retención de grasa.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/articulación.gif">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Articulación del cucharón y cojinetes del cilindro cargador</h3>
+            </div>
+            <p>Inspeccionar y lubricar los puntos de articulación del cucharón y los cojinetes del cilindro cargador, verificando desgaste, fisuras y juego excesivo.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/pivotesuperior.gif">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Cojinetes del pivote superior del cucharón</h3>
+            </div>
+            <p>Lubricar e inspeccionar los cojinetes del pivote superior del cucharón, verificando desgaste, holguras y correcta distribución de grasa.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/abrazadera.gif">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Abrazadera de la horquilla forestal</h3>
+            </div>
+            <p>Verificar la condición de la abrazadera de la horquilla forestal, comprobando fijación, desgaste, deformaciones y seguridad de operación.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/cojinetesdirección.gif">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Cojinetes del cilindro de dirección</h3>
+            </div>
+            <p>Lubricar e inspeccionar los cojinetes del cilindro de dirección, verificando holguras, desgaste, fugas cercanas y correcta operación del sistema.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/cojinetessoporte.gif">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Cojinete de soporte del eje motriz</h3>
+            </div>
+            <p>Lubricar e inspeccionar el cojinete de soporte del eje motriz, verificando juego excesivo, ruido, desgaste o falta de grasa.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/estrias.gif">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Estrías del eje motriz</h3>
+            </div>
+            <p>Lubricar e inspeccionar las estrías del eje motriz para evitar desgaste prematuro, vibraciones o pérdida de transmisión de movimiento.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/horquilla.gif">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Horquilla para paletas</h3>
+            </div>
+            <p>Inspeccionar la horquilla para paletas, verificando deformaciones, fisuras, desgaste, fijación y correcto acople al equipo.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/juegocolumna.gif">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Juego de la columna de dirección</h3>
+            </div>
+            <p>Verificar el juego de la columna de dirección, comprobando que el movimiento lateral no exceda los 25 mm y que no existan holguras anormales.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/cojinetearticulación.gif">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Cojinetes de articulación</h3>
+            </div>
+            <p>Lubricar e inspeccionar los cojinetes de articulación, verificando desgaste, juego excesivo, fisuras y adecuada retención de grasa.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/electrolito.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Nivel electrolito batería</h3>
+            </div>
+            <p>Verificar el nivel y densidad del electrolito de la batería, manteniendo valores entre 1,260 y 1,280 g/cm³ para asegurar un correcto rendimiento.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm1/bateria.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Batería</h3>
+            </div>
+            <p>Inspeccionar el estado general de la batería, verificando fijación, limpieza, terminales y ausencia de corrosión o daños visibles.</p>
+        </div>
+    </div>
+
+</div>
+
+        </section>
+        <div class="boton-volver">
+            <a href="index.html">
+                ← Volver al inicio
+            </a>
+        </div>
+
+        <script src="script.js"></script>
+
+    </body>
+</html>

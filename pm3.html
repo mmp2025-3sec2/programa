@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>PM3 - 1000 HORAS</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <h1>PM3 - 1000 HORAS</h1>
+            <p>
+                Actividades de mantenimiento preventivo
+                del cargador frontal CAT 966H.
+            </p>
+        </header>
+
+        <section class="progreso-pm">
+            <h2>Progreso del Mantenimiento</h2>
+            <div class="barra-contenedor">
+                <div class="barra-progreso" id="barra-progreso">
+                </div>
+            </div>
+            <p id="texto-progreso">
+                0 de 5 actividades completadas
+            </p>
+        </section>
+
+        <div class="contenedor-imprimir">
+            <button onclick="generarOT()">
+                📄 Generar Informe
+            </button>
+        </div>
+
+        <div id="contenido-pm">
+
+    <div class="actividad">
+        <img src="pm3/junta.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Juntas universales del eje motriz</h3>
+            </div>
+            <p>Inspeccionar y lubricar las juntas universales del eje motriz, verificando desgaste, holguras, daños mecánicos y correcta transmisión del movimiento.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm3/aceite.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Aceite de la transmisión</h3>
+            </div>
+            <p>Realizar el cambio de aceite de la transmisión utilizando el lubricante recomendado, verificando posteriormente el nivel correcto y ausencia de fugas.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm3/bisgra.jpg">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Bisagras del guardabarros de movimiento por carretera</h3>
+            </div>
+            <p>Inspeccionar y lubricar las bisagras del guardabarros, verificando desgaste, deformaciones, fijación y libre movimiento de los componentes.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm3/fopsrops.gif">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Estructura de protección ante vuelcos (ROPS)</h3>
+            </div>
+            <p>Inspeccionar la estructura ROPS, verificando fisuras, corrosión, deformaciones, soldaduras dañadas o pernos flojos que comprometan la seguridad.</p>
+        </div>
+    </div>
+
+    <div class="actividad">
+        <img src="pm3/sujetadordebateria.gif">
+        <div class="actividad-texto">
+            <div class="titulo-actividad">
+                <input type="checkbox" onclick="marcarActividad(this)">
+                <h3 class="nombre-actividad">Sujetador de batería</h3>
+            </div>
+            <p>Verificar el estado y ajuste del sujetador de batería, asegurando una correcta fijación para evitar vibraciones o desplazamientos durante la operación.</p>
+        </div>
+    </div>
+
+</div>
+
+</div>
+
+        </div>
+
+        </section>
+        <div class="boton-volver">
+            <a href="index.html">
+                ← Volver al inicio
+            </a>
+        </div>
+
+        <script src="script.js"></script>
+
+    </body>
+</html>

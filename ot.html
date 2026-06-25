@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Informe de Mantenimiento</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+        <h1>INFORME DE MANTENIMIENTO</h1>
+            <p>
+                Generación personalizada de mantenimiento
+                preventivo CAT 966H.
+            </p>
+        </header>
+
+        <section class="ot-contenedor">
+            <div class="datos-ot">
+
+                <div class="campo">
+                    <label>Responsable</label>
+                    <input type="text">
+                </div>
+
+                <div class="campo">
+                    <label>Horómetro del equipo</label>
+                    <input type="text">
+                </div>
+
+                <div class="campo">
+                    <label>Tiempo estimado</label>
+                    <input type="text">
+                </div>
+
+                <div class="campo">
+                    <label>Fecha</label>
+                    <input type="date">
+                </div>
+
+            </div>
+
+            <div class="campo">
+                <label>Observaciones técnicas</label>
+                <textarea placeholder="Ingrese observaciones del mantenimiento"></textarea>
+            </div>
+                    
+            <h2>Actividades Seleccionadas</h2>
+
+            <div id="lista-actividades">
+            </div>
+
+            <div class="contenedor-imprimir">
+                <button onclick="window.print()">
+                     🖨 Imprimir Informe
+                </button>
+            </div>
+
+        </section>
+
+        <div class="boton-volver">
+            <a href="pm1.html">
+                ← Volver al PM
+            </a>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

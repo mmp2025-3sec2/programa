@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>PM2 - 500 HORAS</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <h1>PM2 - 500 HORAS</h1>
+            <p>
+                Actividades de mantenimiento preventivo
+                del cargador frontal CAT 966H.
+            </p>
+        </header>
+
+        <section class="progreso-pm">
+            <h2>Progreso del Mantenimiento</h2>
+            <div class="barra-contenedor">
+                <div class="barra-progreso" id="barra-progreso">
+                </div>
+            </div>
+            <p id="texto-progreso">
+                0 de 17 actividades completadas
+            </p>
+        </section>
+
+        <div class="contenedor-imprimir">
+            <button onclick="generarOT()">
+                📄 Generar Informe
+            </button>
+        </div>
+
+        <div id="contenido-pm">
+
+<div class="actividad">
+<img src="pm2/filtrosecundario.jpg">
+<div class="actividad-texto">
+<div class="titulo-actividad">
+<input type="checkbox" onclick="marcarActividad(this)">
+<h3 class="nombre-actividad">Filtro de aire del motor (secundario)</h3>
+</div>
+<p>Inspeccionar el elemento secundario del filtro de aire del motor, verificando daños, contaminación o restricción que puedan afectar el rendimiento del motor.</p>
+</div>
+</div>
+
+<div class="actividad">
+<img src="pm2/filtroaceite.gif">
+<div class="actividad-texto">
+<div class="titulo-actividad">
+<input type="checkbox" onclick="marcarActividad(this)">
+<h3 class="nombre-actividad">Elemento del filtro de aceite biodegradable</h3>
+</div>
+<p>Verificar o reemplazar el elemento filtrante biodegradable asegurando una adecuada retención de partículas y protección del sistema.</p>
+</div>
+</div>
+
+<div class="actividad">
+<img src="pm2/filtrohidraulico.gif">
+<div class="actividad-texto">
+<div class="titulo-actividad">
+<input type="checkbox" onclick="marcarActividad(this)">
+<h3 class="nombre-actividad">Filtro de aceite del sistema hidráulico</h3>
+</div>
+<p>Reemplazar el filtro hidráulico y verificar el estado general del sistema para mantener una correcta limpieza del aceite.</p>
+</div>
+</div>
+
+<div class="actividad">
+<img src="pm2/SOShidraulico.jpg">
+<div class="actividad-texto">
+<div class="titulo-actividad">
+<input type="checkbox" onclick="marcarActividad(this)">
+<h3 class="nombre-actividad">Muestra de aceite del sistema hidráulico S·O·S</h3>
+</div>
+<p>Tomar una muestra representativa del aceite hidráulico para análisis S·O·S, evaluando desgaste, contaminación y estado del lubricante.</p>
+</div>
+</div>
+
+<div class="actividad">
+<img src="pm2/SOStransmisión.jpg">
+<div class="actividad-texto">
+<div class="titulo-actividad">
+<input type="checkbox" onclick="marcarActividad(this)">
+<h3 class="nombre-actividad">Muestra de aceite de la transmisión S·O·S</h3>
+</div>
+<p>Extraer una muestra de aceite de transmisión para análisis S·O·S con el fin de detectar desgaste prematuro, contaminación o degradación del aceite.</p>
+</div>
+</div>
+
+<div class="actividad">
+<img src="pm2/filtroprimario.gif">
+<div class="actividad-texto">
+<div class="titulo-actividad">
+<input type="checkbox" onclick="marcarActividad(this)">
+<h3 class="nombre-actividad">Filtro primario del sistema de combustible</h3>
+</div>
+<p>Reemplazar el filtro primario del sistema de combustible y cebar el sistema para garantizar una correcta alimentación del motor.</p>
+</div>
+</div>
+
+<div class="actividad">
+<img src="pm2/filtrosecundario.gif">
+<div class="actividad-texto">
+<div class="titulo-actividad">
+<input type="checkbox" onclick="marcarActividad(this)">
+<h3 class="nombre-actividad">Filtro secundario del sistema de combustible</h3>
+</div>
+<p>Sustituir el filtro secundario del sistema de combustible y realizar el cebado correspondiente para eliminar aire atrapado en el circuito.</p>
+</div>
+</div>
+
+<div class="actividad">
+<img src="pm2/tapaycolador.gif">
+<div class="actividad-texto">
+<div class="titulo-actividad">
+<input type="checkbox" onclick="marcarActividad(this)">
+<h3 class="nombre-actividad">Tapa y colador del tanque de combustible</h3>
+</div>
+<p>Inspeccionar y limpiar la tapa y colador del tanque de combustible verificando ausencia de suciedad, contaminación o restricción de flujo.</p>
+</div>
+</div>
+
+<div class="actividad">
+<img src="pm2/radiador.jpg">
+<div class="actividad-texto">
+<div class="titulo-actividad">
+<input type="checkbox" onclick="marcarActividad(this)">
+<h3 class="nombre-actividad">Nivel de aditivo acondicionador (SCA)</h3>
+</div>
+<p>Verificar el nivel del aditivo acondicionador del refrigerante. Para sistemas ELC añadir 1.18 litros de prolongador cuando corresponda.</p>
+</div>
+</div>
+
+<div class="actividad">
+<img src="pm2/radiador.jpg">
+<div class="actividad-texto">
+<div class="titulo-actividad">
+<input type="checkbox" onclick="marcarActividad(this)">
+<h3 class="nombre-actividad">Limpieza externa de panales del radiador</h3>
+</div>
+<p>Realizar limpieza externa del radiador utilizando aire comprimido máximo de 205 kPa o agua a presión máxima de 275 kPa.</p>
+</div>
+</div>
+
+<div class="actividad">
+<img src="pm2/manguera.jpg">
+<div class="actividad-texto">
+<div class="titulo-actividad">
+<input type="checkbox" onclick="marcarActividad(this)">
+<h3 class="nombre-actividad">Estado de mangueras y abrazaderas</h3>
+</div>
+<p>Inspeccionar todas las mangueras y abrazaderas verificando fugas, grietas, endurecimiento, deformaciones y correcto apriete.</p>
+</div>
+</div>
+
+<div class="actividad">
+<img src="pm2/accionador.jpg">
+<div class="actividad-texto">
+<div class="titulo-actividad">
+<input type="checkbox" onclick="marcarActividad(this)">
+<h3 class="nombre-actividad">Presión de alivio de la tapa del tanque</h3>
+</div>
+<p>Comprobar la presión de alivio de la tapa del tanque verificando valores entre 10 y 14 PSI y vacío de 0 PSI.</p>
+</div>
+</div>
+
+<div class="actividad">
+<img src="pm2/accionador.jpg">
+<div class="actividad-texto">
+<div class="titulo-actividad">
+<input type="checkbox" onclick="marcarActividad(this)">
+<h3 class="nombre-actividad">Accionador de inclinación del capó</h3>
+</div>
+<p>Inspeccionar el accionador de inclinación del capó verificando fijación, funcionamiento, fugas y correcto desplazamiento.</p>
+</div>
+</div>
+
+<div class="actividad">
+<img src="pm2/estriasdirección.gif">
+<div class="actividad-texto">
+<div class="titulo-actividad">
+<input type="checkbox" onclick="marcarActividad(this)">
+<h3 class="nombre-actividad">Estrías de la columna de dirección</h3>
+</div>
+<p>Lubricar e inspeccionar las estrías de la columna de dirección verificando desgaste, corrosión y holguras excesivas.</p>
+</div>
+</div>
+
+<div class="actividad">
+<img src="pm2/cableado.jpg">
+<div class="actividad-texto">
+<div class="titulo-actividad">
+<input type="checkbox" onclick="marcarActividad(this)">
+<h3 class="nombre-actividad">Estado del cableado</h3>
+</div>
+<p>Inspeccionar el cableado eléctrico verificando aislamiento, fijación, conectores, empalmes y posibles daños por vibración o temperatura.</p>
+</div>
+</div>
+
+<div class="actividad">
+<img src="pm2/estructura.jpg">
+<div class="actividad-texto">
+<div class="titulo-actividad">
+<input type="checkbox" onclick="marcarActividad(this)">
+<h3 class="nombre-actividad">Estructura y soldaduras del chasis central</h3>
+</div>
+<p>Realizar una inspección visual del chasis central verificando fisuras, deformaciones, corrosión o fallas en las soldaduras estructurales.</p>
+</div>
+</div>
+
+<div class="actividad">
+<img src="pm2/tiemposciclo.jpg">
+<div class="actividad-texto">
+<div class="titulo-actividad">
+<input type="checkbox" onclick="marcarActividad(this)">
+<h3 class="nombre-actividad">Tiempos de ciclo hidráulico en caliente</h3>
+</div>
+<p>Comprobar los tiempos de ciclo hidráulico con el sistema a temperatura de operación para evaluar el rendimiento de bombas y componentes hidráulicos.</p>
+</div>
+</div>
+
+</div>
+
+
+</div>
+
+        </div>
+
+        </section>
+        <div class="boton-volver">
+            <a href="index.html">
+                ← Volver al inicio
+            </a>
+        </div>
+
+        <script src="script.js"></script>
+
+    </body>
+</html>
